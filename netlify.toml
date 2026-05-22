@@ -16,18 +16,16 @@
 #   /blynk-api/update?token=TOKEN&V0=5
 #
 # Netlify forward ke:
-#   https://blynk.cloud/external/api/get?token=TOKEN&V0
-#   https://blynk.cloud/external/api/update?token=TOKEN&V0=5
+#   https://sgp1.blynk.cloud/external/api/get?token=TOKEN&V0
+#   https://sgp1.blynk.cloud/external/api/update?token=TOKEN&V0=5
 #
 # ════════════════════════════════════════════════════════════
-
 # Proxy Blynk Cloud API — hilangkan CORS error
 [[redirects]]
   from   = "/blynk-api/*"
-  to     = "https://blynk.cloud/external/api/:splat"
+  to     = "https://sgp1.blynk.cloud/external/api/:splat"
   status = 200
   force  = true
-
 # Semua route lain fallback ke index.html (SPA support)
 [[redirects]]
   from   = "/*"
